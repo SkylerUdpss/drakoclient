@@ -1,1 +1,16 @@
 service=on
+version-allowed=1.0.0
+disabled-version=0.0.9
+disabled-version=0.0.8
+disabled-version=0.0.7
+disabled-version=0.0.6
+disabled-version=0.0.5
+disabled-version=0.0.4
+disabled-version=0.0.3
+disabled-version=0.0.2
+disabled-version=0.0.1
+
+
+
+
+
